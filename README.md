@@ -21,7 +21,7 @@ Please write a comprehensive, high-quality, and visually engaging README.md for 
 Make sure the README contains the following sections:
 
 1. 🚀 Project Title & Overview: A catchy title and a clear, high-level summary of what the project does.
-2. 🏗️ Architecture & Flow Scheme: Use a Mermaid diagram to visualize the technical workflow/pipeline of the project from start to finish.
+2. 🏗️ Architecture & Flow Scheme: Use a mermaid (graph TD) diagram to visualize the technical workflow/pipeline of the project from start to finish.
 3. 📂 Directory Structure: A tree-like representation of the project workspace.
 4. 📄 File Details: Break down the main scripts, models, assets, and configurations, explaining the exact role of each file (use clickable file:/// paths).
 5. 🧮 How It Works (Core Logic): Detail the core algorithms, mathematics, or business logic used (e.g., coordinate checks, API endpoints, state management).
