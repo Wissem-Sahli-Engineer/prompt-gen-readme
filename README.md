@@ -30,3 +30,19 @@ Make sure the README contains the following sections:
 
 Here is the context of my codebase:
 - [Paste list of files, imports, and a brief description of what each file does]
+```
+---
+---
+
+# Python Project Initializer 🚀
+
+A quick-reference template and automation script for initializing clean, consistent Python project structures with a local virtual environment (`.venv`).
+
+## 🛠️ The One-Liner Setup
+
+To instantly create the standard directory structure, create a virtual environment, and configure your `.gitignore`, open your terminal in your new project directory and run:
+
+```bash
+mkdir -p data models && touch README.md .gitignore main.py utils.py requirements.txt && python3 -m venv .venv && source .venv/bin/activate && pip install --upgrade pip
+```
+
